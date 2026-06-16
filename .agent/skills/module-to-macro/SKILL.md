@@ -7,6 +7,10 @@ description: How to convert an effect in src/animation into a stand-alone macro 
 
 When a user asks to convert an effect from the `src/animation/` directory into a stand-alone macro for Foundry VTT, follow these instructions to ensure the macro is self-contained, fully functional, and well-formatted.
 
+> [!IMPORTANT]
+> **Workflow Priority Notice:** If the user is requesting a brand new animation that does not yet exist in the codebase, **do NOT start by writing a standalone macro**. 
+> You must first design, implement, and register the animation directly within the module (`src/animation/effects/`). Once the module implementation is complete and registered, you can then proceed to use this skill to create the corresponding standalone macro.
+
 ## Core Conversion Steps
 
 1. **Locate the Effect File**: Find the relevant animation script in `src/animation/effects/`.

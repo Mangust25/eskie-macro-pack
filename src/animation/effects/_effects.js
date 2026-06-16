@@ -67,6 +67,7 @@ import { mistyStep } from "./token/misty-step.js";
 import { petrified } from "./active-effect/petrified.js";
 import { petrifyingGaze } from "./multi-token/petrifying-gaze.js";
 import { possession } from "./token/possession/possession.js";
+import { portalCut } from "./token/portal-cut.js";
 import { psychicTeleportation } from "./template/psychic-teleportation.js";
 import { rage } from "./active-effect/rage/_rage.js";
 import { rapidStrike } from "./on-target/rapid-strike.js";
@@ -172,6 +173,7 @@ export const effect = {
     petrified,
     petrifyingGaze,
     possession,
+    portalCut,
     psychicTeleportation,
     rage,
     rapidStrike,
